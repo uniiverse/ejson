@@ -18,6 +18,6 @@ Gem::Specification.new do |spec|
   spec.test_files    = spec.files.grep(%r{^(test|spec|features)/})
   spec.require_paths = ["lib"]
 
-  spec.add_runtime_dependency "thor", "~> 0.18"
+  spec.add_runtime_dependency "thor", ">= 0.18", "< 2" # uniiverse: relaxed for Rails 6.1 (railties needs thor ~> 1.0)
   spec.add_development_dependency "rake", "~> 10.3.2"
 end
